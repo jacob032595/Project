@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "equipment_id": 1,
+    "equipment_name": "Canon DSLR Camera",
+    "customer": "Existing Customer",
+    "from_date": "2026-01-10",
+    "to_date": "2026-01-15",
+    "total": 9000.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 3,
+    "equipment_id": 1,
+    "equipment_name": "Canon DSLR Camera",
+    "customer": "Test3",
+    "from_date": "2026-01-16",
+    "to_date": "2026-01-18",
+    "total": 3000.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 6,
+    "equipment_id": 1,
+    "equipment_name": "Canon DSLR Camera",
+    "customer": "",
+    "from_date": "2026-06-09",
+    "to_date": "2026-06-24",
+    "total": 24000.0,
+    "status": "confirmed"
+  },
+  {
+    "id": 7,
+    "equipment_id": 1,
+    "equipment_name": "Canon DSLR Camera",
+    "customer": "jacob baleje",
+    "from_date": "2026-01-01",
+    "to_date": "2026-01-09",
+    "total": 13500.0,
+    "status": "confirmed"
+  }
+]
